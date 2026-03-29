@@ -1,0 +1,5 @@
+body { font-family: Arial; background: white; text-align: center; }
+h1 { background: black; color: white; padding: 10px; }
+button { background: blue; color: white; padding: 5px; margin:5px; }
+#cars { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+.car { border:1px solid black; padding:10px; margin:10px; background: yellow; width:150px;}
